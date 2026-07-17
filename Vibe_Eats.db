@@ -1,0 +1,69 @@
+CREATE SCHEMA IF NOT EXISTS vibe_eats;
+
+CREATE TABLE vibe_eats.dim_clientes(
+	id_cliente INT PRIMARY KEY,
+	nome_cliente VARCHAR (150),
+	idade INT,
+	cidade VARCHAR (100),
+	bairro VARCHAR (100),
+	data_cadastro DATE
+);
+
+CREATE TABLE vibe_eats.dim_restaurantes (
+	id_restaurante INT PRIMARY KEY,
+	nome_restaurante VARCHAR (150),
+	tipo_culinaria VARCHAR (100),
+	avaliacao_media_restaurante DECIMAL (3, 1)
+);
+
+CREATE TABLE vibe_eats.dim_entregadores(
+	id_entregador INT PRIMARY KEY,
+	nome_entregador VARCHAR (50),
+	veiculo VARCHAR (50),
+	avaliacao_entregador DECIMAL (3, 1)
+);
+
+CREATE TABLE vibe_eats.fato_pedidos (
+	id_pedido INT PRIMARY KEY,
+	id_cliente INT,
+	id_restaurante INT,
+	id_entregador INT,
+	valor_prato DECIMAL (10, 2),
+	valor_entrega DECIMAL (10, 2),
+	cupom_aplicado VARCHAR (100),
+	distancia_km DECIMAL (5, 2),
+	tempo_preparo_minutos INT,
+	tempo_deslocamento_minutos INT,
+	tempo_total_minuto INT,
+	avaliacao_pedido INT,
+	data_hora_pedido TIMESTAMP,
+	FOREIGN KEY (id_cliente) REFERENCES vibe_eats.dim_clientes(id_cliente),
+	FOREIGN KEY (id_restaurante) REFERENCES vibe_eats.dim_restaurantes(id_restaurante),
+	FOREIGN KEY (id_entregador) REFERENCES vibe_eats.dim_entregadores(id_entregador)
+);
+
+SELECT 
+    r.nome_restaurante,
+    r.tipo_culinaria,
+    ROUND(SUM(p.valor_prato), 2) AS faturamento_total,
+    ROUND(AVG(p.avaliacao_pedido), 2) AS nota_media_pedidos
+FROM vibe_eats.fato_pedidos p
+INNER JOIN vibe_eats.dim_restaurantes r ON p.id_restaurante = r.id_restaurante
+GROUP BY r.nome_restaurante, r.tipo_culinaria
+ORDER BY faturamento_total DESC
+LIMIT 5;
+
+SELECT 
+	CASE
+		WHEN p.distancia_km <=3.0 THEN 'Curta Distancia (Até 3km)'
+		WHEN p.distancia_km BETWEEN 3.01 AND 7.0 THEN 'Média Distância (3.01 a 7km)'
+		ELSE 'Longa Distância(Acima de 7km)'
+	END AS faixa_distancia,
+	COUNT(p.id_pedido) AS total_pedidos,
+	ROUND(AVG(p.tempo_deslocamento_minutos), 1) AS tempo_medio_deslocamento_min,
+	ROUND(AVG(p.valor_entrega), 2) AS valor_medio_frete
+FROM vibe_eats.fato_pedidos p
+GROUP BY 1
+ORDER BY valor_medio_frete ASC;
+	
+		
