@@ -1,0 +1,151 @@
+id_entregador,nome_entregador,veiculo,avaliacao_entregador
+1,Camila Abreu,Bicicleta,4.8
+2,Ana Liz Costela,Moto,4.7
+3,Cecilia Vieira,Bicicleta,4.8
+4,Srta. Maria Eduarda Lopes,Bicicleta,4.2
+5,Sra. Pietra Castro,Carro,4.4
+6,Renan Martins,Bicicleta,4.8
+7,Laura Aparecida,Moto,4.9
+8,Diogo Novais,Bicicleta,5.0
+9,Melissa Rios,Moto,5.0
+10,Ana Julia Moura,Carro,4.3
+11,Catarina Ramos,Bicicleta,4.5
+12,Rafaela Freitas,Moto,4.6
+13,Hadassa Cavalcanti,Bicicleta,4.4
+14,Davi Miguel Nascimento,Carro,4.8
+15,Davi Luiz Marques,Bicicleta,5.0
+16,Caio da Luz,Moto,4.0
+17,Srta. Natália Ramos,Moto,5.0
+18,Clarice Macedo,Moto,4.5
+19,Levi Pereira,Bicicleta,4.2
+20,Lucca Pastor,Moto,4.0
+21,Marcelo da Rosa,Carro,4.3
+22,João Pedro Souza,Bicicleta,4.7
+23,Emilly Rezende,Bicicleta,5.0
+24,Luan Jesus,Bicicleta,4.9
+25,Otto Teixeira,Bicicleta,4.5
+26,Sophie Pastor,Bicicleta,4.6
+27,Sr. Ravy Fonseca,Moto,4.5
+28,Allana Novais,Carro,4.4
+29,Dra. Aylla Campos,Carro,4.6
+30,Ana Júlia Melo,Bicicleta,4.2
+31,Marina Farias,Moto,5.0
+32,Maria Isis Macedo,Carro,4.4
+33,Isadora Andrade,Carro,4.6
+34,Gael Farias,Bicicleta,4.9
+35,Maria Cecília Montenegro,Bicicleta,4.5
+36,Heitor Vasconcelos,Carro,4.9
+37,Vinícius Moreira,Moto,4.9
+38,Maria Luísa Moreira,Carro,4.1
+39,Aurora Brito,Carro,4.9
+40,João Guilherme da Cunha,Carro,4.4
+41,Sr. Davi Duarte,Bicicleta,4.9
+42,Bruna Mendonça,Carro,4.5
+43,Gael Duarte,Bicicleta,4.6
+44,Manuella Rezende,Carro,4.1
+45,Clara Costa,Carro,4.5
+46,Srta. Bella Cavalcanti,Carro,4.7
+47,Lara Montenegro,Carro,4.2
+48,Liam Leão,Moto,4.5
+49,Danilo da Conceição,Carro,4.3
+50,Alice Cavalcante,Carro,4.1
+51,Yan Caldeira,Carro,4.3
+52,Anthony Gabriel Pires,Bicicleta,4.6
+53,Gael Henrique Pereira,Bicicleta,4.4
+54,Caio Vieira,Carro,4.9
+55,Arthur Gabriel Nascimento,Bicicleta,4.6
+56,Lavínia Rezende,Moto,4.1
+57,Eloá da Rosa,Carro,4.6
+58,Miguel Silva,Moto,5.0
+59,Raul Cunha,Carro,4.4
+60,Srta. Evelyn Moura,Carro,4.2
+61,Valentim Fonseca,Moto,4.9
+62,Lucas Gabriel Pacheco,Carro,4.1
+63,Isabela Teixeira,Bicicleta,4.2
+64,Sr. Rafael Montenegro,Bicicleta,4.7
+65,Levi Pinto,Moto,4.6
+66,Dra. Rafaela da Paz,Moto,4.7
+67,Ana Liz Borges,Carro,4.2
+68,Davi Monteiro,Carro,4.2
+69,Felipe Teixeira,Moto,4.7
+70,Juan Aparecida,Bicicleta,4.0
+71,Luiza Fogaça,Carro,4.6
+72,Dr. André Campos,Carro,4.8
+73,Beatriz Caldeira,Moto,4.1
+74,Bianca Montenegro,Carro,4.4
+75,João Pedro Freitas,Moto,4.5
+76,Srta. Caroline Aparecida,Bicicleta,4.9
+77,Dr. Isaac Rios,Carro,5.0
+78,Isaac Alves,Moto,4.2
+79,Marcela Monteiro,Moto,4.1
+80,Dra. Alana Casa Grande,Carro,4.8
+81,Liam Fonseca,Carro,4.0
+82,Clara Sampaio,Bicicleta,4.9
+83,Kamilly Ramos,Moto,4.2
+84,Larissa Oliveira,Carro,4.2
+85,Samuel Albuquerque,Moto,4.2
+86,Arthur Martins,Carro,4.1
+87,Guilherme Rezende,Bicicleta,4.5
+88,Ana Sophia da Paz,Moto,4.1
+89,Fernanda Sampaio,Bicicleta,4.3
+90,Sra. Julia das Neves,Carro,4.7
+91,Joana Fogaça,Bicicleta,4.0
+92,Ana Lívia Mendes,Carro,4.7
+93,Sarah Vieira,Bicicleta,4.5
+94,Gabrielly Aparecida,Moto,4.5
+95,Noah Abreu,Moto,4.6
+96,Emanuelly Vasconcelos,Bicicleta,4.6
+97,Dr. Lorenzo Pacheco,Moto,4.8
+98,Rodrigo Fernandes,Bicicleta,4.9
+99,Levi Castro,Carro,4.9
+100,Maria Cecília Moreira,Carro,4.5
+101,Srta. Ana Lívia Lima,Bicicleta,4.1
+102,Pietra Marques,Bicicleta,4.1
+103,Nathan da Costa,Bicicleta,4.8
+104,Matteo Campos,Moto,4.9
+105,Dr. Vinícius Rodrigues,Moto,4.6
+106,Bernardo Peixoto,Moto,4.6
+107,Allana Caldeira,Moto,4.3
+108,Sofia Pereira,Moto,4.7
+109,Olivia Barbosa,Carro,4.7
+110,José Nunes,Moto,4.3
+111,Otto Melo,Moto,4.9
+112,Rael Campos,Carro,4.8
+113,Juliana Novaes,Carro,4.1
+114,Maria Helena Lopes,Bicicleta,4.4
+115,João Guilherme Barbosa,Moto,4.8
+116,Maria Vitória Camargo,Carro,4.1
+117,Diego Machado,Carro,4.3
+118,Sara Carvalho,Bicicleta,4.5
+119,Luísa da Mata,Moto,4.1
+120,Catarina Porto,Carro,4.6
+121,Lunna Lopes,Moto,4.3
+122,Anthony Siqueira,Bicicleta,4.4
+123,Dr. Leonardo Cavalcanti,Moto,4.1
+124,Dr. Arthur Gabriel Fonseca,Bicicleta,4.9
+125,Mirella Lima,Bicicleta,4.3
+126,Maria Júlia Câmara,Bicicleta,4.5
+127,Matheus Montenegro,Moto,4.2
+128,Valentim Rocha,Carro,4.2
+129,Manuella Sales,Bicicleta,4.4
+130,Isabela Lopes,Moto,4.9
+131,Sra. Cecilia Duarte,Carro,4.4
+132,Yago Machado,Carro,4.1
+133,Heitor Correia,Moto,4.0
+134,Ana Julia Correia,Carro,4.6
+135,Dr. Nicolas Ramos,Moto,4.1
+136,Mariah Casa Grande,Carro,4.4
+137,João Vitor Martins,Bicicleta,4.8
+138,Maria Sophia Rocha,Bicicleta,4.6
+139,João Lucas Ribeiro,Moto,4.2
+140,Allana Duarte,Carro,4.6
+141,Ryan Pereira,Carro,4.4
+142,Antônio Freitas,Carro,4.3
+143,Ana Clara Pinto,Bicicleta,4.5
+144,Heitor da Paz,Bicicleta,4.3
+145,Aurora Fonseca,Bicicleta,4.9
+146,Otávio Rezende,Carro,4.8
+147,Isis Peixoto,Bicicleta,4.8
+148,Luan Pereira,Carro,4.8
+149,Igor da Paz,Bicicleta,4.5
+150,Sr. Leandro Fonseca,Carro,5.0
